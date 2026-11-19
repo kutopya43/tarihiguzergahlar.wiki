@@ -2,15 +2,15 @@ Altıntaş'tan;
 - Gediz'e -> Kışlaönü, Cumhuriyet Caddesi, Külliye, Gediz Caddesi, Yük Kapısı, Yokuşbaşı
 - Aslanapa'ya -> Gümüşeşik, Güney yolu, Müderris, Taşbayır
 - Tavşanlı'ya -> Cincinönü, Meydan, Kobakdibi, Okmeydanı
-- Boyüzük'e -> yazılacak
-- Eskişehir'e -> -önemsiz-
+- Boyüzük'e -> -şehir dışı-
+- Eskişehir'e -> -şehir dışı-
 
 Eskişehir'den;
 - Gediz'e -> Kışlaönü, Cumhuriyet Caddesi, Külliye, Gediz Caddesi, Yük Kapısı, Yokuşbaşı
 - Aslanapa'ya -> Gümüşeşik, Güney yolu, Müderris, Taşbayır
 - Tavşanlı'ya -> Meydan, Kobakdibi, Okmeydanı
-- Altıntaş'a -> -önemsiz-
-- Boyüzük'e -> -önemsiz-
+- Altıntaş'a -> -şehir dışı-
+- Boyüzük'e -> -şehir dışı-
 
 Aslanapa'dan;
 - Gediz'e -> Beşikkaya Caddesi, Ahi Erbasan Caddesi, Kapan, Külliye, Gediz Caddesi, Yük Kapısı, Yokuşbaşı 
@@ -22,15 +22,15 @@ Aslanapa'dan;
 - Eskişehir'e -> *yukarıda*
 
 Bozüyük'ten;
-- Gediz'e -> yazılacak
+- Gediz'e -> Musalla, Meydan, Germiyan Caddesi, Sadettin, İshak Fakih, Kurşunlu, Dükkancık, Gediz Caddesi, Taşkapı, Yokuşbaşı
 - Aslanapa'ya -> *yukarıda*
-- Tavşanlı'ya -> yazılacak
+- Tavşanlı'ya -> Musalla, Mithat Paşa Caddesi, Kobakdibi, Okmeydanı
 - Altıntaş'a -> *yukarıda*
-- Eskişehir'e -> -önemsiz-
+- Eskişehir'e -> -şehir dışı-
 
 Gediz'den; 
 - Aslanapa'ya -> *yukarıda*
-- Tavşanlı'ya -> yazılacak
+- Tavşanlı'ya -> Yokuşbaşı, Yokuş, Okmeydanı
 - Altıntaş'a -> *yukarıda*
 - Bozüyük'e -> *yukarıda*
 - Eskişehir'e -> *yukarıda*
