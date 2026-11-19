@@ -1,3 +1,14 @@
+//
+
+Altıntaş, Afyon
+Eskişehir
+Aslanapa
+Gediz, Çavdarhisar
+Tavşanlı, Domaniç
+Bozüyük, Bursa, İstanbul
+
+//
+
 Altıntaş'tan;
 - Gediz'e -> Kışlaönü, Cumhuriyet Caddesi, Külliye, Gediz Caddesi, Yük Kapısı, Yokuşbaşı
 - Aslanapa'ya -> Gümüşeşik, Güney yolu, Müderris, Taşbayır
@@ -43,10 +54,18 @@ Tavşanlı'dan;
 - Eskişehir'e -> *yukarıda*
 
 //
-Altıntaş, Afyon
-Eskişehir
-Aslanapa
-Gediz, Çavdarhisar
-Tavşanlı, Domaniç
-Bozüyük, Bursa, İstanbul
 
+Cincinönü -> Altıntaş + Eskişehir
+Yokuşbaşı -> Gediz
+Okmeydanı -> Tavşanlı 
+Gökçimen -> Aslapana + Çavdarhisar
+
+//
+
+Kışlaönü -> Cincinönü + Bozüyük
+
+//
+
+Kapan = Gökçimen + Kışlaönü + Aşağı Çarşı + Külliye
+Külliye = Dükkancık + Aşağı Çarşı + Kapan + Poyraz
+Meydan -> Cincinönü + Musalla + Okmeydanı + Sadettin
