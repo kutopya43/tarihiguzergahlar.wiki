@@ -69,3 +69,13 @@ Kışlaönü -> Cincinönü + Bozüyük
 Kapan = Gökçimen + Kışlaönü + Aşağı Çarşı + Külliye
 Külliye = Dükkancık + Aşağı Çarşı + Kapan + Poyraz
 Meydan -> Cincinönü + Musalla + Okmeydanı + Sadettin
+
+//
+
+Tüm bunlar şehrin en eski güzergahlarını ortaya çıkarmakla kalmıyor ve şehirle ilgili iki önemli bilgi daha sunuyor;
+- Aşağı Çarşı'nın neden orada olduğu *çünkü tüm yolların kesişim noktası
+- Kale kapılarının neden oraya yapıldığı 
+
+//
+
+Abdullah Reha Nazlı
