@@ -22,24 +22,24 @@ Aslanapa'dan;
 - Eskişehir'e -> *yukarıda*
 
 Bozüyük'ten;
-- Gediz'e ->
+- Gediz'e -> yazılacak
 - Aslanapa'ya -> *yukarıda*
-- Tavşanlı'ya ->
-- Altıntaş'a ->
+- Tavşanlı'ya -> yazılacak
+- Altıntaş'a -> *yukarıda*
 - Eskişehir'e -> -önemsiz-
 
 Gediz'den; 
-- Aslanapa'ya ->
-- Tavşanlı'ya ->
+- Aslanapa'ya -> *yukarıda*
+- Tavşanlı'ya -> yazılacak
 - Altıntaş'a -> *yukarıda*
-- Bozüyük'e -> 
+- Bozüyük'e -> *yukarıda*
 - Eskişehir'e -> *yukarıda*
 
 Tavşanlı'dan; 
-- Aslanapa'ya -> 
-- Gediz'e ->
+- Aslanapa'ya -> *yukarıda*
+- Gediz'e -> *yukarıda*
 - Altıntaş'a -> *yukarıda*
-- Bozüyük'e -> 
+- Bozüyük'e -> *yukarıda*
 - Eskişehir'e -> *yukarıda*
 
 //
